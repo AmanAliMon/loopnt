@@ -59,7 +59,7 @@ async function handleRegister() {
       </div>
 
       <div style="font-size: 12px; color: #64748b;">
-        Connected to http://localhost:3000/api/v1/auth/register
+        Connected to http://localhost:5000/api/v1/auth/register
       </div>
     </section>
 

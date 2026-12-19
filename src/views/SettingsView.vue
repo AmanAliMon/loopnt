@@ -138,7 +138,7 @@ async function updatePassword() {
 }
 
 function saveApiSettings() {
-  apiConfig.setBaseUrl(apiBaseUrl.value.trim() || 'http://localhost:3000/api/v1')
+  apiConfig.setBaseUrl(apiBaseUrl.value.trim() || 'http://localhost:5000/api/v1')
   toast.success('API Base URL saved')
 }
 
@@ -359,13 +359,13 @@ onMounted(() => {
     <div v-else class="card card-padded" style="max-width: 660px;">
       <h2 class="card-title-lg" style="margin-bottom: 6px;">API Connection Settings</h2>
       <p class="card-subtitle" style="margin-bottom: 20px;">
-        Backend REST API base endpoint (defaults to http://localhost:3000/api/v1).
+        Backend REST API base endpoint (defaults to http://localhost:5000/api/v1).
       </p>
 
       <div style="display: flex; flex-direction: column; gap: 16px;">
         <div class="form-group">
           <label class="form-label">API Base URL</label>
-          <input v-model="apiBaseUrl" class="form-input" placeholder="http://localhost:3000/api/v1" />
+          <input v-model="apiBaseUrl" class="form-input" placeholder="http://localhost:5000/api/v1" />
         </div>
 
         <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px;">

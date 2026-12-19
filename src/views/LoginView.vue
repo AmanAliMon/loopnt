@@ -59,7 +59,7 @@ function handleSocialNotice(provider) {
       </div>
 
       <div style="font-size: 12px; color: #64748b;">
-        Connected to http://localhost:3000/api/v1
+        Connected to http://localhost:5000/api/v1
       </div>
     </section>
 
