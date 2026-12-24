@@ -1,4 +1,4 @@
-const DEFAULT_BASE = import.meta.env.VITE_API_BASE_URL || 'http://3.26.215.216:5000/api/v1'
+const DEFAULT_BASE = import.meta.env.VITE_API_BASE_URL || 'https://3.26.215.216:5000/api/v1'
 
 export const apiConfig = {
   getBaseUrl() {
