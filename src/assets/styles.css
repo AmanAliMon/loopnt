@@ -19,7 +19,7 @@
   --border-input: #d1d5db;
   --border-light: #f1f5f9;
   --success-bg: #dcfce7;
-  --success-text: #15803d;
+    --success-text: #15803d;
   --warning-bg: #ffedd5;
   --warning-text: #c2410c;
   --danger-bg: #fee2e2;
@@ -876,7 +876,6 @@ a {
   box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25);
   display: flex;
   flex-direction: column;
-  overflow: hidden;
 }
 
 .modal-card.wide {
@@ -1051,3 +1050,6 @@ a {
     padding: 20px 16px;
   }
 }
+
+
+.modal-card{overflow-x: auto;}
