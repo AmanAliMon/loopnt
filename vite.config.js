@@ -13,7 +13,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api/v1': {
-        target: process.env.VITE_PROXY_TARGET || 'http://3.26.215.216:5000/mcp',
+        target: process.env.VITE_PROXY_TARGET || 'http://3.26.215.216:5000/',
         changeOrigin: true
       }
     }
